@@ -1,38 +1,46 @@
 .App {
+  font-family: Arial, sans-serif;
+  padding: 24px;
+  color: #495e57;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #edefee;
+  border-radius: 16px;
+  text-align: left;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+input, select, button {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #f4ce14;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .App {
+    padding: 16px;
   }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+  form {
+    width: 100%;
+    padding: 16px;
   }
 }
