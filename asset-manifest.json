@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/coursera-test/static/css/main.bd119b6a.css",
+    "main.js": "/coursera-test/static/js/main.ee281378.js",
+    "static/js/453.16481ede.chunk.js": "/coursera-test/static/js/453.16481ede.chunk.js",
+    "index.html": "/coursera-test/index.html",
+    "main.bd119b6a.css.map": "/coursera-test/static/css/main.bd119b6a.css.map",
+    "main.ee281378.js.map": "/coursera-test/static/js/main.ee281378.js.map",
+    "453.16481ede.chunk.js.map": "/coursera-test/static/js/453.16481ede.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bd119b6a.css",
+    "static/js/main.ee281378.js"
+  ]
+}
